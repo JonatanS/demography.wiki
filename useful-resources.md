@@ -1,5 +1,5 @@
 # Useful Resources
-## This page is used to keep track of technologies and tutorials worth bookmarking
+**This page is used to keep track of technologies and tutorials worth bookmarking**
 
 ###Tutorials:
 **interactive dashboard with D3:**
