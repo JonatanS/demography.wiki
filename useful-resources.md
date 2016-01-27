@@ -8,6 +8,9 @@
 **drag and drop functionality for dashboards**
 [Tutorial](https://anmolkoul.wordpress.com/2015/07/06/drag-and-drop-visuals-in-your-interactive-dashboard-gridster-d3-js/)
 
+**Simple dashboard design in D3**
+[3-step Tutorial that explains how to structure a simple dashboard](http://mobiledevmemo.com/building-a-lightweight-flexible-d3-js-dashboard-part-1-of-2/)
+
 ###Technologies:
 **Gridster.js**
 [Gridster](http://gridster.net/#download) is a JS library to implement drag and drop
