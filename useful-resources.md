@@ -17,7 +17,7 @@
 Drag and resize widgets in the UI. [Demo](https://rawgit.com/ManifestWebDesign/angular-gridster/master/index.html#/dashboard) [Code](https://www.npmjs.com/package/angular-gridster)
 
 **Crossfilter**
-[Crossfilter](http://square.github.io/crossfilter/) let's you bind datasets of various graphs to dynamically update multiple graphs
+Let's you bind datasets of various graphs to dynamically update multiple graphs. [Code](http://square.github.io/crossfilter/) 
 
 **dc.js**
-[dc.js](http://dc-js.github.io/dc.js/) is a framework built on top of d3.js that plays nicely with Crossfilter.
+dc.jsis a framework built on top of d3.js that plays nicely with Crossfilter.[Code](http://dc-js.github.io/dc.js/) 
