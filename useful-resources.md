@@ -14,7 +14,7 @@
 
 ###Technologies:
 **Angular Gridster**
-[Demo](https://rawgit.com/ManifestWebDesign/angular-gridster/master/index.html#/dashboard) [Code](https://www.npmjs.com/package/angular-gridster)
+Drag and resize widgets in the UI. [Demo](https://rawgit.com/ManifestWebDesign/angular-gridster/master/index.html#/dashboard) [Code](https://www.npmjs.com/package/angular-gridster)
 
 **Crossfilter**
 [Crossfilter](http://square.github.io/crossfilter/) let's you bind datasets of various graphs to dynamically update multiple graphs
