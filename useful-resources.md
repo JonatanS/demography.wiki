@@ -2,6 +2,7 @@
 **This page is used to keep track of technologies and tutorials worth bookmarking**
 
 ###Tutorials:
+**Great 1 minute Overview by a pro!** [overview](https://anmolkoul.wordpress.com/2015/06/29/open-source-enabled-interactive-analytics-an-overview/)
 **interactive dashboard with D3:**
 [Great tutorial on building a complex dashboard from scratch](https://anmolkoul.wordpress.com/2015/06/05/interactive-data-visualization-using-d3-js-dc-js-nodejs-and-mongodb/)
 
@@ -12,8 +13,8 @@
 [3-step Tutorial that explains how to structure a simple dashboard](http://mobiledevmemo.com/building-a-lightweight-flexible-d3-js-dashboard-part-1-of-2/)
 
 ###Technologies:
-**Gridster.js**
-[Gridster](http://gridster.net/#download) is a JS library to implement drag and drop
+**Angular Gridster**
+[Demo](https://rawgit.com/ManifestWebDesign/angular-gridster/master/index.html#/dashboard) [Code](https://www.npmjs.com/package/angular-gridster)
 
 **Crossfilter**
 [Crossfilter](http://square.github.io/crossfilter/) let's you bind datasets of various graphs to dynamically update multiple graphs
