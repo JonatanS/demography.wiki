@@ -2,7 +2,7 @@
 
 This means that you can create a dashboard, using Dash.js, and then dynamically 
 
-In order to use the API, you need to create an account in the app, and request an API key from the profile page.
+In order to use the API, you need to create an account in the app, and request an API key from your profile page.
 
 This API uses [JSON Web Token](https://jwt.io/introduction/) in order to let your app communicate directly with our backend.
 
