@@ -1,6 +1,6 @@
 **The dash.js API offers simple CRUD functionality for our app. It enables you to create datasets, and to add, update and remove entries, remotely, from your application.**
 
-This means that you can create a dashboard, using Dash.js, and then dynamically 
+This means that you can create a dashboard, using Dash.js, and then dynamically send data our way.
 
 In order to use the API, you need to create an account in the app, and request an API key from your profile page.
 
