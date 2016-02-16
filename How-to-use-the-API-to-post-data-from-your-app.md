@@ -12,12 +12,12 @@ You need to include your API key with every request. You can include it in the _
 ### The API Endpoints:
 1. GET: /dash/datasets 
 get all datasets by the user
-example: https://secret-lowlands-29484.herokuapp.com/dash/datasets?token=yourSecureToken
+example: http://www.dashjs.io/dash/datasets?token=yourSecureToken
 
 2. POST: /dash/datasets
 create a new dataset
 example: 
-url: https://secret-lowlands-29484.herokuapp.com/dash/datasets
+url: http://www.dashjs.io/dash/datasets
 body: 
 {
 "token": "yourSecureToken",
@@ -30,7 +30,7 @@ body:
 3. POST: /dash/datasets/:datasetId/entries
 update or add entries in an existing dataset
 example: 
-url: https://secret-lowlands-29484.herokuapp.com/dash/datasets/12345/entries
+url: http://www.dashjs.io/dash/datasets/12345/entries
 body: 
 {
 "token": "yourSecureToken",
@@ -41,7 +41,7 @@ body:
 4. DELETE: /dash/datasets/:datasetId/entries
 remove entries in an existing dataset
 example: 
-url: https://secret-lowlands-29484.herokuapp.com/dash/datasets/12345/entries
+url: http://www.dashjs.io/dash/datasets/12345/entries
 body: 
 {
 "token": "yourSecureToken",
