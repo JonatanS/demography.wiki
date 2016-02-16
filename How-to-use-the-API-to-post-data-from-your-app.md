@@ -1,4 +1,4 @@
-``**The dash.js API offers simple CRUD functionality for our app. It enables you to create datasets, and to add, update and remove entries, remotely, from your application.**
+**The dash.js API offers simple CRUD functionality for our app. It enables you to create datasets, and to add, update and remove entries, remotely, from your application.**
 
 This means that you can create a dashboard, using Dash.js, and then dynamically send data our way.
 
@@ -19,13 +19,13 @@ create a new dataset
 example: 
 url: http://www.dashjs.io/dash/datasets
 body: 
-`{`
-`"token": "yourSecureToken",`
-`"title": "My First Dataset",`
-`"data": [{"id":1, "val":"hello"}, {"id":2, "val":"hi"}],`
-`"shortDescription": "This Dataset contains athlete data from the 2014 summer olympics",`
-`"isPublic": true`
-`}`
+```{
+"token": "yourSecureToken",
+"title": "My First Dataset",
+"data": [{"id":1, "val":"hello"}, {"id":2, "val":"hi"}],
+"shortDescription": "This Dataset contains athlete data from the 2014 summer olympics",
+"isPublic": true
+}```
 
 3. POST: /dash/datasets/:datasetId/entries
 update or add entries in an existing dataset
