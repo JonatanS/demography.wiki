@@ -16,10 +16,10 @@ example: http://www.dashjs.io/dash/datasets?token=yourSecureToken
 
 2. POST: /dash/datasets
 create a new dataset
-example: 
-url: http://www.dashjs.io/dash/datasets
-body: 
+example:
 ```
+url: http://www.dashjs.io/dash/datasets
+body:
 {
     "token": "yourSecureToken",
     "title": "My First Dataset",
