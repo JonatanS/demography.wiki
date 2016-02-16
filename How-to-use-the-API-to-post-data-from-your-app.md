@@ -19,34 +19,34 @@ create a new dataset
 example: 
 url: http://www.dashjs.io/dash/datasets
 body: 
-{
-"token": "yourSecureToken",
-"title": "My First Dataset",
-"data": [{"id":1, "val":"hello"}, {"id":2, "val":"hi"}],
-"shortDescription": "This Dataset contains athlete data from the 2014 summer olympics",
-"isPublic": true
-}
+    {
+    "token": "yourSecureToken",
+    "title": "My First Dataset",
+    "data": [{"id":1, "val":"hello"}, {"id":2, "val":"hi"}],
+    "shortDescription": "This Dataset contains athlete data from the 2014 summer olympics",
+    "isPublic": true
+    }
 
 3. POST: /dash/datasets/:datasetId/entries
 update or add entries in an existing dataset
 example: 
 url: http://www.dashjs.io/dash/datasets/12345/entries
 body: 
-{
-"token": "yourSecureToken",
-"title": "My New Title",
-"data": [{"id":1, "val":"hello again"}, {"id":3, "val":"add this entry"}]
-}
+    {
+    "token": "yourSecureToken",
+    "title": "My New Title",
+    "data": [{"id":1, "val":"hello again"}, {"id":3, "val":"add this entry"}]
+    }
 
 4. DELETE: /dash/datasets/:datasetId/entries
 remove entries in an existing dataset
 example: 
 url: http://www.dashjs.io/dash/datasets/12345/entries
 body: 
-{
-"token": "yourSecureToken",
-"data": [{"id":1}, {"id":2}, {"_id":1234552847393}]
-}
+    {
+    "token": "yourSecureToken",
+    "data": [{"id":1}, {"id":2}, {"_id":1234552847393}]
+    }
 
 ### Parameters: 
 token (required, string), title (required, string), data (required, array), shortDescription (optional, string), isPublic (optional, boolean, default: false)
