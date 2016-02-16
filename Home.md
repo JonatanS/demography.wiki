@@ -1,1 +1,1 @@
-Welcome to the demography wiki!
+Welcome to the Dash JS wiki!
